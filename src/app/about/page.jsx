@@ -27,6 +27,7 @@ export default function AboutPage() {
             </p>
           </div>
           <div>
+            {/* eslint-disable-next-line @next/next/no-img-element */}
             <img 
               src="https://images.unsplash.com/photo-1527631746610-bca00a040d60?auto=format&fit=crop&w=800&q=80" 
               alt="Travel team" 
